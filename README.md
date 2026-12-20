@@ -38,6 +38,7 @@ While a spell flyout is open (a portal or teleport list, for example), the bars 
 
 - Pet action bar
 - Stance bar
+- Totem bar
 - Micro menu
 - Bags bar
 - Experience and reputation bar

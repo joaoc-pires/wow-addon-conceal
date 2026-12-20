@@ -218,6 +218,11 @@ Conceal.elements = {
       name = "Enable Stance Action Bar", tooltip = "Conceal Stance Action Bar",
       combat = { key = "stanceBarConcealDuringCombat", name = "Hide Stance Action Bar in combat",
                  tooltip = "Only shows the stance action bar when the mouse is hovering" } },
+    -- Totem bar only exists for classes with totems; hidden elsewhere via requiresFrame.
+    { cat = "extra", key = "totemBar", frame = "MultiCastActionBarFrame", revealOnFlyout = true, requiresFrame = true,
+      name = "Enable Totem Action Bar", tooltip = "Conceal Totem Action Bar",
+      combat = { key = "totemBarConcealDuringCombat", name = "Hide Totem Action Bar in combat",
+                 tooltip = "Only shows the totem action bar when the mouse is hovering" } },
     { cat = "extra", key = "microBar", frame = "MicroMenuContainer",
       name = "Enable Micro Bar", tooltip = "Conceal Micro Bar",
       combat = { key = "microBarConcealDuringCombat", name = "Hide Micro Bar in combat",
